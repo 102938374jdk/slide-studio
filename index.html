@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>簡報配配看</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="top">
+ <strong>簡報配配看</strong>
+ <nav><button id="nav-g" class="on">模板庫</button><button id="nav-e">編輯簡報</button></nav>
+ <span class="gap"></span>
+ <button id="b-ai">交給 AI</button><button id="b-ex">匯出</button><button id="b-play" class="key">播放</button>
+</header>
+<main id="gallery">
+ <div class="gh">
+  <h1>挑一款喜歡的，之後都能換</h1>
+  <div class="row"><input id="q" type="search" placeholder="搜尋模板，例如 水墨、像素、貓" aria-label="搜尋模板"><select id="fst" aria-label="版面骨架"></select><button id="g-rand">隨機搭配一組</button></div>
+  <div class="row"><div id="cats" class="chips"></div><div id="view" class="seg" role="group" aria-label="預覽頁面"></div></div>
+ </div>
+ <div id="cards"></div>
+</main>
+<main id="editor" hidden>
+ <aside id="slides"><div id="list"></div><button id="add">新增頁面</button></aside>
+ <section id="mid">
+  <div class="bar"><button id="undo" title="Ctrl+Z">復原</button><button id="redo" title="Ctrl+Y">重做</button><span class="gap"></span><button id="t-en">預覽進場</button><button id="t-tr">預覽轉場</button></div>
+  <div id="stagew"><div id="stage"></div></div>
+  <p class="hint">直接點畫面上的文字就能改；圖片格點一下或把圖拖進去。</p>
+  <label for="notes">講稿（只有自己看得到）</label><textarea id="notes" rows="3"></textarea>
+ </section>
+ <aside id="panel"><div class="tabs"><button data-t="mix" class="on">搭配</button><button data-t="con">這頁內容</button></div><div id="pbody"></div></aside>
+</main>
+<dialog id="dlg"><div id="dbody"></div></dialog>
+<div id="toast" role="status"></div>
+<div id="player"></div>
+<div id="work" aria-hidden="true"></div>
+<div id="print"></div>
+<input id="file" type="file" hidden>
+<script src="js/pack.js"></script><script src="js/worlds.js"></script><script src="js/acad.js"></script><script src="js/mega.js"></script><script src="js/lay.js"></script><script src="js/laya.js"></script><script src="js/demoa.js"></script><script src="js/themes.js"></script><script src="js/fx.js"></script><script src="js/deck.js"></script><script src="js/export.js"></script><script src="js/app.js"></script>
+</body>
+</html>
